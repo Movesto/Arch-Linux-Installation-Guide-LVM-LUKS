@@ -54,7 +54,7 @@ This guide provides a comprehensive, step-by-step process for installing Arch Li
 
     mkfs.fat -F32 /dev/sda1
 
-🛠 Step 3: Set Up LUKS Encryption
+ Step 3: Set Up LUKS Encryption
 
     Encrypt the Main Partition:
 
@@ -233,4 +233,4 @@ This step will allow your system to boot without asking for the LUKS passphrase.
 
     (After rebooting, you will be greeted by the Cosmic Greeter. Log in to your new Cosmic session.)
 
-🎉 Congratulations! Your laptop is now running a fully encrypted, auto-decrypting Arch Linux installation! 🚀
+ Congratulations! Your device is now running a fully encrypted, auto-decrypting Arch Linux installation! 
